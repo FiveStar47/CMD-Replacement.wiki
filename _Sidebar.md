@@ -1,0 +1,1 @@
+This is a cmd replacement for school or work where cmd.exe is blocked from running
